@@ -8,3 +8,4 @@ npm run int:db
 cd ..
 cd ./FRONTEND
 npm run start
+
